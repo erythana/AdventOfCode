@@ -1,8 +1,11 @@
 {
   "version": 2,
-  "dgSpecHash": "9pTl9rz6E7s=",
+  "dgSpecHash": "49AOR6yFMvQ=",
   "success": true,
   "projectFilePath": "/home/chris/Programming/AdventOfCode/AdventOfCodeLib/AdventOfCodeLib.csproj",
-  "expectedPackageFiles": [],
+  "expectedPackageFiles": [
+    "/home/chris/.nuget/packages/microsoft.netcore.app.ref/8.0.22/microsoft.netcore.app.ref.8.0.22.nupkg.sha512",
+    "/home/chris/.nuget/packages/microsoft.aspnetcore.app.ref/8.0.22/microsoft.aspnetcore.app.ref.8.0.22.nupkg.sha512"
+  ],
   "logs": []
 }

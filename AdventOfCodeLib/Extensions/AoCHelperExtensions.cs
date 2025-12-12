@@ -32,5 +32,17 @@ namespace AdventOfCodeLib.Extensions
         public static bool IsDigit(this char character) => character >= 48 && character <= 57;
 
         public static int ToInt(this char character) => character - '0';
+
+        public static long ExtractNumber(this string line)
+        {
+            long tempResult = 0;
+            for (var i = 0; i < line.Length; i++)
+            {
+                if (line[i].IsDigit())
+                    tempResult = tempResult * 10 + line[i].ToInt();
+            }
+
+            return tempResult;
+        }
     }
 }

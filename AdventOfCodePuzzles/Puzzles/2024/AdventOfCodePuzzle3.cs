@@ -4,6 +4,7 @@ using System.Linq;
 using System.Text.RegularExpressions;
 using AdventOfCodeLib;
 using AdventOfCodeLib.Attributes;
+using AdventOfCodeLib.Extensions;
 using AdventOfCodePuzzles.Models;
 
 namespace AdventOfCodePuzzles.Puzzles._2024

@@ -27,17 +27,5 @@ namespace AdventOfCodeLib
                         .GetMethods()
                         .Where(m => m.GetCustomAttribute(typeof(PuzzleMethodAttribute), true) is not null)));
         }
-
-        public static long ExtractNumber(this string line)
-        {
-            long tempResult = 0;
-            for (var i = 0; i < line.Length; i++)
-            {
-                if (line[i].IsDigit())
-                    tempResult = tempResult * 10 + line[i].ToInt();
-            }
-
-            return tempResult;
-        }
     }
 }

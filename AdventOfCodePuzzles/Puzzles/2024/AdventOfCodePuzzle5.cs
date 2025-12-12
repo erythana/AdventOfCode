@@ -4,6 +4,7 @@ using System.Diagnostics;
 using System.Linq;
 using AdventOfCodeLib;
 using AdventOfCodeLib.Attributes;
+using AdventOfCodeLib.Extensions;
 using AdventOfCodePuzzles.Models;
 
 namespace AdventOfCodePuzzles.Puzzles._2024

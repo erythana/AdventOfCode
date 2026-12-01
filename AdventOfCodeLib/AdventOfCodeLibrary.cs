@@ -21,6 +21,7 @@ namespace AdventOfCodeLib
             var assembly = Assembly.Load("AdventOfCodePuzzles");
             return assembly.GetTypes()
                 .Where(t => t.GetInterface(nameof(IPuzzleClass)) is not null && !t.IsAbstract) 
+                .Where(t => t.GetCustomAttribute<PuzzleTypeAttribute>()?.IsTemplate is not true)
                 .Select(x =>
                     new Puzzle(x, 
                         methods: x

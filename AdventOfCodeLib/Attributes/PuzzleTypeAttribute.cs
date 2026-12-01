@@ -12,4 +12,7 @@ public class PuzzleTypeAttribute : DescriptionAttribute
 
     public int Year { get; }
     public int Day { get; }
+
+    /// <summary>Marks a template class that should not be listed as a puzzle.</summary>
+    public bool IsTemplate { get; set; }
 }

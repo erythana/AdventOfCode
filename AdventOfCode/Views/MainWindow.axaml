@@ -2,15 +2,17 @@
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
         xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
-        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="600"
+        xmlns:vm="clr-namespace:AdventOfCode.ViewModels"
+        mc:Ignorable="d" d:DesignWidth="600" d:DesignHeight="800"
         x:Class="AdventOfCode.Views.MainWindow"
+        x:DataType="vm:MainWindowViewModel"
         Icon="/Assets/avalonia-logo.ico"
         Title="AdventOfCode"
-        Width="500"
-        Height="NaN">
+        Width="600"
+        Height="800">
     <Window.Resources>
         <DataTemplate x:Key="ComboBoxItemTemplate">
-            <TextBlock Text="{Binding Path=Name}" />
+            <TextBlock Text="{ReflectionBinding Name}" />
         </DataTemplate>
     </Window.Resources>
 

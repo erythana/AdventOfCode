@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.Diagnostics;
 using System.Linq;
 using System.Text.RegularExpressions;
+using System.Threading.Tasks;
 using AdventOfCodeLib.Attributes;
 using AdventOfCodePuzzles.Models;
 using AdventOfCodeLib.Extensions;
@@ -107,8 +108,15 @@ namespace AdventOfCodePuzzles.Puzzles._2026
         {
             var result = 0L;
 
+            var instructions = string.Join("", input.RemoveWhitespaces()).Split( ['[',']'], StringSplitOptions.TrimEntries | StringSplitOptions.RemoveEmptyEntries);
+            var results = new HashSet<long>();
 
-            return result;
+            // lets try the other way around - can we find a solution to get to "i"?
+            for (int i = 0; i < 9999; i++)
+            {
+
+            }
+            return results.Sum();
         }
 
         [GeneratedRegex("^([0-9])$")]
